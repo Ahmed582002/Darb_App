@@ -41,6 +41,7 @@ dependencies:
   flutter_dotenv:
   supabase_flutter:
   go_router:
+  flutter_native_splash: ^2.4.8
 
 dev_dependencies:
   flutter_test:
@@ -95,3 +96,18 @@ flutter:
   #
   # For details regarding fonts from package dependencies,
   # see https://flutter.dev/to/font-from-package
+
+flutter_native_splash:
+  color: "#F8F8F8"
+  image: assets/images/splash_screen.png
+  fullscreen: true
+  android: true
+  ios: true
+  android_gravity: fill
+  ios_content_mode: scaleAspectFill
+  web_image_mode: cover
+  android_12:
+    image: assets/images/splash_screen.png
+    color: "#F8F8F8"
+    android_gravity: fill
+    icon_background_color: "#F8F8F8"
