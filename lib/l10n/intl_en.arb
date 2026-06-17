@@ -1,0 +1,52 @@
+{
+    "app_name": "Darb",
+    "app_tagline": "Reliable journeys for every destination",
+  
+    "welcome_back": "Welcome back",
+    "login_subtitle": "Log in to your Darb account to start your journey",
+    "phone_or_email": "Phone number or Email",
+    "phone_hint": "e.g. +1 (555) 000-0000 or email@darb.co",
+    "password": "Password",
+    "password_hint": "Enter your password",
+    "continue_btn": "Continue",
+    "or_continue_with": "OR CONTINUE WITH",
+    "google": "Google",
+    "apple": "Apple",
+    "no_account": "Don't have an account?",
+    "sign_up": "Sign Up",
+  
+    "create_account": "Create Account",
+    "signup_subtitle": "Join Darb for a seamless travel experience",
+    "full_name": "Full Name",
+    "email": "Email",
+    "phone_number": "Phone Number",
+  
+    "forget_password": "Forget Password",
+    "reset_password": "Reset Password",
+    "reset_subtitle": "Enter your email address to reset your password",
+  
+    "verification": "Verification",
+    "check_email": "Check your email",
+    "verify": "Verify",
+    "resend_code": "Resend Code",
+  
+    "home": "Home",
+    "rides": "Rides",
+    "activity": "Activity",
+    "profile": "Profile",
+  
+    "current_location": "Current Location",
+    "where_to": "Where to?",
+    "darb_ride": "Darb Ride",
+    "darb_delivery": "Darb Delivery",
+  
+    "payment_method": "Payment Method",
+    "cash": "Cash",
+    "card": "Card",
+    "confirm_ride": "Confirm Ride",
+  
+    "history": "History",
+    "notifications": "Notifications",
+    "support": "Support",
+    "logout": "Logout"
+  }

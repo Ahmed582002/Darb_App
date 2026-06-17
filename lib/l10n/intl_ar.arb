@@ -1,0 +1,44 @@
+{
+    "app_name": "درب",
+    "app_tagline": "رحلات موثوقة لكل وجهة",
+  
+    "welcome_back": "مرحباً بعودتك",
+    "login_subtitle": "سجل الدخول إلى حساب درب لبدء رحلتك",
+    "phone_or_email": "رقم الهاتف أو البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "password_hint": "ادخل كلمه المرور",
+    "continue_btn": "متابعة",
+    "google": "جوجل",
+    "apple": "آبل",
+    "no_account": "ليس لديك حساب؟",
+    "sign_up": "إنشاء حساب",
+    "create_account": "إنشاء حساب",
+    "full_name": "الاسم بالكامل",
+    "email": "البريد الإلكتروني",
+    "phone_number": "رقم الهاتف",
+  
+    "forget_password": "نسيت كلمة المرور",
+    "reset_password": "إعادة تعيين كلمة المرور",
+  
+    "verification": "التحقق",
+    "check_email": "تحقق من بريدك الإلكتروني",
+    "verify": "تحقق",
+    "resend_code": "إعادة إرسال الكود",
+  
+    "home": "الرئيسية",
+    "rides": "الرحلات",
+    "activity": "النشاط",
+    "profile": "الملف الشخصي",
+  
+    "current_location": "الموقع الحالي",
+    "where_to": "إلى أين؟",
+  
+    "payment_method": "طريقة الدفع",
+    "cash": "نقدي",
+    "card": "بطاقة",
+  
+    "history": "السجل",
+    "notifications": "الإشعارات",
+    "support": "الدعم",
+    "logout": "تسجيل الخروج"
+  }
