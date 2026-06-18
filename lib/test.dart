@@ -1,4 +1,4 @@
-import 'package:darp_app/core/constants/color.dart';
+import 'package:darp_app/core/constants/app_colors.dart';
 import 'package:darp_app/core/constants/images.dart';
 import 'package:flutter/material.dart';
 import 'core/widgets/custom_button.dart';

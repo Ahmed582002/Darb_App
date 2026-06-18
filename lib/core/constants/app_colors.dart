@@ -1,25 +1,31 @@
-
-import 'dart:ui';
-
 import 'package:flutter/material.dart';
 
 class AppColors {
-  static const Color primaryColor = Color(0xff3B71D8);
-  static const Color secondaryColor = Color(0xff3B71D8);
-  static const Color headerColor = Color(0xffFFD656);
-  static const Color borderColor = Color(0xffE2E8F0);
-  static const Color textFormFieldBackground = Color(0xffF8FAFC);
-  static const Color iconColor = Color(0xff3B71D8);
-  static const Color cardColor = Color(0xfff5f5f5);
-  static const Color cardTitleColor = Color(0xff1F2937);
-  static const Color cardCostColor = Color(0xff4B5563);
-  static const Color detailsCostColor = Color(0xff22C55E);
-  static  Color profileSecondaryColor = Colors.deepPurple.withOpacity(0.1);
+  static const Color primary = Color(0xFFF2B705);
 
+  static const Color scaffoldBackground = Color(0xFFF8F8F8);
 
+  static const Color card = Color(0xFFFFFFFF);
 
+  static const Color textPrimary = Color(0xFF171A22);
 
+  static const Color textSecondary = Color(0xFF6B7280);
 
+  static const Color icon = Color(0xFF171A22);
 
+  static const Color border = Color(0xFFE5E7EB);
 
+  static const Color success = Color(0xFF22C55E);
+
+  static const Color error = Color(0xFFEF4444);
+
+  static const Color warning = Color(0xFFF59E0B);
+
+  static const Color shadow = Color(0x26000000);
+
+  static const LinearGradient primaryGradient = LinearGradient(
+    begin: Alignment.centerLeft,
+    end: Alignment.centerRight,
+    colors: [Color(0xFFFFD54F), primary, Color(0xFFD99A00)],
+  );
 }

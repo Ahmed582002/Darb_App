@@ -1,8 +1,12 @@
 import 'package:darp_app/core/cache/cache_helper.dart';
+import 'package:darp_app/core/localization/localization_claude.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_dotenv/flutter_dotenv.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'core/routes/app_router.dart';
+
+final ValueNotifier<Locale> appLocale = ValueNotifier(const Locale('ar'));
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -20,10 +24,26 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp.router(
-      title: 'DARB App',
-      debugShowCheckedModeBanner: false,
-      routerConfig: router,
+    return ValueListenableBuilder<Locale>(
+      valueListenable: appLocale,
+      builder: (context, locale, _) {
+        return MaterialApp.router(
+          title: 'DARB App',
+          debugShowCheckedModeBanner: false,
+          routerConfig: router,
+          locale: locale,
+          localizationsDelegates: const [
+            AppLocalizations.delegate,
+            GlobalMaterialLocalizations.delegate,
+            GlobalWidgetsLocalizations.delegate,
+            GlobalCupertinoLocalizations.delegate,
+          ],
+          supportedLocales: const [
+            Locale('ar'),
+            Locale('en'),
+          ],
+        );
+      },
     );
   }
 }
