@@ -6,6 +6,7 @@ import 'package:darp_app/core/theme/text_styles.dart';
 import 'package:darp_app/core/widgets/custom_button.dart';
 import 'package:darp_app/core/widgets/custom_social_button.dart';
 import 'package:darp_app/core/widgets/custom_text_field.dart';
+import 'package:darp_app/core/widgets/language_toggle_button.dart';
 import 'package:darp_app/features/auth/presentation/cubit/auth_cubit/auth_cubit.dart';
 import 'package:darp_app/features/auth/presentation/cubit/auth_cubit/auth_states.dart';
 import 'package:flutter/material.dart';
@@ -90,7 +91,11 @@ class _RegisterScreenState extends State<RegisterScreen> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.center,
                 children: [
-                  SizedBox(height: sh * 0.05),
+                  Align(
+                    alignment: AlignmentDirectional.topStart,
+                    child: const LanguageToggleButton(),
+                  ),
+                  SizedBox(height: sh * 0.015),
 
                   Image.asset(AppImages.logo, height: (sh * 0.10).clamp(60, 90)),
                   SizedBox(height: sh * 0.03),

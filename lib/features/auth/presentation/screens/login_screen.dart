@@ -6,6 +6,7 @@ import 'package:darp_app/core/theme/text_styles.dart';
 import 'package:darp_app/core/widgets/custom_button.dart';
 import 'package:darp_app/core/widgets/custom_social_button.dart';
 import 'package:darp_app/core/widgets/custom_text_field.dart';
+import 'package:darp_app/core/widgets/language_toggle_button.dart';
 import 'package:darp_app/features/auth/presentation/cubit/auth_cubit/auth_cubit.dart';
 import 'package:darp_app/features/auth/presentation/cubit/auth_cubit/auth_states.dart';
 import 'package:flutter/material.dart';
@@ -84,7 +85,11 @@ class _LoginScreenState extends State<LoginScreen> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.center,
                 children: [
-                  SizedBox(height: sh * 0.06),
+                  Align(
+                    alignment: AlignmentDirectional.topStart,
+                    child: const LanguageToggleButton(),
+                  ),
+                  SizedBox(height: sh * 0.02),
 
                   Image.asset(AppImages.logo, height: (sh * 0.11).clamp(65, 100)),
                   SizedBox(height: sh * 0.045),

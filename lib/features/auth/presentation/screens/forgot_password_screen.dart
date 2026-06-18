@@ -5,6 +5,7 @@ import 'package:darp_app/core/routes/route_paths.dart';
 import 'package:darp_app/core/theme/text_styles.dart';
 import 'package:darp_app/core/widgets/custom_button.dart';
 import 'package:darp_app/core/widgets/custom_text_field.dart';
+import 'package:darp_app/core/widgets/language_toggle_button.dart';
 import 'package:darp_app/features/auth/presentation/cubit/auth_cubit/auth_cubit.dart';
 import 'package:darp_app/features/auth/presentation/cubit/auth_cubit/auth_states.dart';
 import 'package:flutter/material.dart';
@@ -155,6 +156,9 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
 }
 
 /// Shared AppBar for all inner auth screens.
+/// The language toggle is placed at AlignmentDirectional.topStart:
+/// left side in English (LTR) and right side in Arabic (RTL).
+/// The back button is on the opposite side.
 class AuthAppBar extends StatelessWidget implements PreferredSizeWidget {
   final String title;
   const AuthAppBar({super.key, required this.title});
@@ -168,16 +172,36 @@ class AuthAppBar extends StatelessWidget implements PreferredSizeWidget {
       backgroundColor: AppColors.scaffoldBackground,
       elevation: 0,
       scrolledUnderElevation: 0,
-      leading: IconButton(
-        icon: const Icon(Icons.arrow_back, color: AppColors.primary),
-        onPressed: () => context.pop(),
-      ),
-      title: Text(
-        title,
-        style: const TextStyle(
-          color: AppColors.textPrimary,
-          fontSize: 18,
-          fontWeight: FontWeight.w600,
+      automaticallyImplyLeading: false,
+      titleSpacing: 0,
+      title: Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 4),
+        child: Row(
+          children: [
+            // topStart: left in LTR (English), right in RTL (Arabic)
+            const LanguageToggleButton(),
+            Expanded(
+              child: Text(
+                title,
+                style: const TextStyle(
+                  color: AppColors.textPrimary,
+                  fontSize: 18,
+                  fontWeight: FontWeight.w600,
+                ),
+                textAlign: TextAlign.center,
+              ),
+            ),
+            // topEnd: right in LTR (English), left in RTL (Arabic)
+            IconButton(
+              icon: Icon(
+                Directionality.of(context) == TextDirection.rtl
+                    ? Icons.arrow_forward
+                    : Icons.arrow_back,
+                color: AppColors.primary,
+              ),
+              onPressed: () => context.pop(),
+            ),
+          ],
         ),
       ),
     );
