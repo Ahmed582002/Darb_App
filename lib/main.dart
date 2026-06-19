@@ -1,5 +1,6 @@
 import 'package:darp_app/core/cache/cache_helper.dart';
 import 'package:darp_app/core/localization/localization_claude.dart';
+import 'package:darp_app/core/theme/theme.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_dotenv/flutter_dotenv.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
@@ -30,6 +31,9 @@ class MyApp extends StatelessWidget {
         return MaterialApp.router(
           title: 'DARB App',
           debugShowCheckedModeBanner: false,
+          theme: ThemeManger.lightTheme(),
+          darkTheme: ThemeManger.darkTheme(),
+          themeMode: ThemeMode.system,
           routerConfig: router,
           locale: locale,
           localizationsDelegates: const [

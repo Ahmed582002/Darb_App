@@ -47,7 +47,7 @@ class CustomButton extends StatelessWidget {
                   height: 22,
                   child: CircularProgressIndicator(
                     strokeWidth: 2,
-                    color: Colors.white,
+                    color: AppColors.textPrimary,
                   ),
                 )
               : Row(
@@ -56,14 +56,14 @@ class CustomButton extends StatelessWidget {
                     Text(
                       text,
                       style: const TextStyle(
-                        color: Colors.white,
+                        color: AppColors.textPrimary,
                         fontSize: 16,
                         fontWeight: FontWeight.w700,
                       ),
                     ),
                     if (icon != null) ...[
                       const SizedBox(width: 10),
-                      Icon(icon, color: Colors.white, size: 20),
+                      Icon(icon, color: AppColors.textPrimary, size: 20),
                     ],
                   ],
                 ),
